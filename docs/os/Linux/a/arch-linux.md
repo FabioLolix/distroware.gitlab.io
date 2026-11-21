@@ -91,7 +91,7 @@ Maintain [several hundreds pkgbuild on the AUR](https://aur.archlinux.org/packag
 | Based on              | Independent |
 | Status                | Active |
 | First release         | 0.1 2002/03/12 |
-| Last release          |  |
+| Final release         | - |
 | Architecture          | x86_64 |
 | Category              | Desktop, Server |
 | Desktop (default)     | - |
