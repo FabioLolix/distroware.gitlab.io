@@ -10,7 +10,7 @@ Arch Linux 2025.08.01 booted in Qemu
 
 Have a fairly complete website
 
-## Overview
+## Overview and history
 
 <https://wiki.archlinux.org/title/Arch_Linux>
 <https://wiki.archlinux.org/title/Frequently_asked_questions>
