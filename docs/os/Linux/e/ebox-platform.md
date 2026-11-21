@@ -1,3 +1,3 @@
 # eBox Platform
 
-See [Zentyal](../z/Zentyal.md)
+See [Zentyal](../z/zentyal.md)
