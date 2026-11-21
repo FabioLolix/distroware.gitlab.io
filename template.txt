@@ -24,11 +24,11 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 
 
 
-## In the timelines
-
-
-
 ## Other
+
+
+
+## In the timelines
 
 
 
@@ -43,6 +43,8 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 | Homepage              |  |
 | Based on              |  |
 | Status                |  |
+| First release         |  |
+| Final release         |  |
 | Architecture          |  |
 | Category              |  |
 | Desktop (default)     |  |
@@ -62,7 +64,7 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 | Country               |  |
 | IRC                   |  |
 | Forum                 |  |
-| Blog                  |  |
+| Blog / News           |  |
 | Mailing list          |  |
 | Docs                  |  |
 | Bugtracker            |  |
@@ -93,6 +95,13 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 * 
 
 
+## About this page
+
+This page source can be found at:
+
+* <https://gitlab.com/Distroware/distroware.gitlab.io/-/tree/master/docs/os/Linux/>
+* <https://github.com/FabioLolix/distroware.gitlab.io/tree/master/docs/os/Linux/>
+
 ## Other derivates
 
 * 
@@ -100,12 +109,12 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 
 ## Derivates
 
+#### Other derivates
+
 * 
 
 
-## About this page
+#### Derivates
 
-This page source can be found at:
+* 
 
-* <https://gitlab.com/Distroware/distroware.gitlab.io/-/tree/master/docs/os/Linux/>
-* <https://github.com/FabioLolix/distroware.gitlab.io/tree/master/docs/os/Linux/>
