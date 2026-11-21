@@ -102,10 +102,6 @@ This page source can be found at:
 * <https://gitlab.com/Distroware/distroware.gitlab.io/-/tree/master/docs/os/Linux/>
 * <https://github.com/FabioLolix/distroware.gitlab.io/tree/master/docs/os/Linux/>
 
-## Other derivates
-
-* 
-
 
 ## Derivates
 
