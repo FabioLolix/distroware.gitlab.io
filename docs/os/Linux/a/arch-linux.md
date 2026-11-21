@@ -80,7 +80,7 @@ Yes
 
 ## Fabio's notes
 
-Distroware owner `FabioLolix` [maintain over 500 pkgbuilds on AUR](https://aur.archlinux.org/packages?O=0&SeB=M&K=FabioLolix&outdated=&SB=l&SO=d&PP=50&submit=Go)
+Maintain [several hundreds pkgbuild on the AUR](https://aur.archlinux.org/packages?O=0&SeB=M&K=FabioLolix&outdated=&SB=l&SO=d&PP=50&submit=Go)
 
 
 ## Table
@@ -90,6 +90,8 @@ Distroware owner `FabioLolix` [maintain over 500 pkgbuilds on AUR](https://aur.a
 | Homepage              | <https://archlinux.org/> |
 | Based on              | Independent |
 | Status                | Active |
+| First release         | 0.1 2002/03/12 |
+| Last release          |  |
 | Architecture          | x86_64 |
 | Category              | Desktop, Server |
 | Desktop (default)     | - |
@@ -144,7 +146,7 @@ ISOs are published typically the first of the month, selected release date below
 
 * 2017.03.01 2017/03/01 <https://archlinux.org/releng/releases/2017.03.01/> last i686 release
 * 0.7.2 2006/05/18 <https://archlinux.org/releng/releases/0.7.2/> first x86_64 release
-* 0.1 2002/03/12 <https://archlinux.org/releng/releases/0.1/>
+* 0.1 2002/03/12 <https://archlinux.org/releng/releases/0.1/> first release
 
 
 ## Selected links
@@ -161,15 +163,24 @@ This page source can be found at:
 
 ## Derivates
 
-Unofficial ports to other CPU architectures:
+#### Unofficial ports to other CPU architectures:
 
-* Arch Linux 32
-* Arch Linux ARM (ALARM)
+* [Arch Linux 32](../a/arch-linux-32.md)
+* [Arch Linux ARM (ALARM)](../a/arch-linux-arm.md)
 * [ArchPower](../a/archpower.md)
 * [Arch Linux RISC-V](https://github.com/archlinux-riscv)
 * [Loong Arch Linux](https://github.com/loongarchlinux/)
 
-***
 
-Other derivates in alphabetical order
+#### Other derivates
+
+* Chakra
+* eweOS
+* KAOS
+
+
+#### Derivates
+
+* CachyOS
+* Manjaro
 
