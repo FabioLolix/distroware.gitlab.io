@@ -8,7 +8,7 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 ## Website feedback
 
 
-## Overview
+## Overview and history
 
 
 | username | password | notes |
@@ -24,11 +24,11 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 
 
 
-## In the timelines
-
-
-
 ## Other
+
+
+
+## In the timelines
 
 
 
@@ -43,6 +43,8 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 | Homepage              |  |
 | Based on              |  |
 | Status                |  |
+| First release         |  |
+| Final release         |  |
 | Architecture          |  |
 | Category              |  |
 | Desktop (default)     |  |
@@ -62,6 +64,7 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 | Country               |  |
 | IRC                   |  |
 | Forum                 |  |
+| Blog / News           |  |
 | Mailing list          |  |
 | Docs                  |  |
 | Bugtracker            |  |
@@ -101,4 +104,12 @@ This page source can be found at:
 
 ## Derivates
 
+#### Other derivates
+
+* 
+
+
+#### Derivates
+
+* 
 
