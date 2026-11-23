@@ -60,23 +60,23 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 | Compiler              |  |
 | Language              |  |
 | Country               |  |
-| IRC                   |  |
-| Forum                 |  |
-| Blog                  |  |
-| Mailing list          |  |
-| Docs                  |  |
-| Bugtracker            |  |
-| Donations             |  |
-| Commercial            |  |
-| Price                 |  |
-| Contact               |  |
-| Social                | <br> |
-| ArchiveOS             |  |
-| Distrowatch           |  |
+| IRC                   | - |
+| Forum                 | - |
+| Blog                  | - |
+| Mailing list          | - |
+| Docs                  | - |
+| Bugtracker            | - |
+| Donations             | - |
+| Commercial            | - |
+| Price                 | - |
+| Contact               | - |
+| Social                | - |
+| ArchiveOS             | <https://archiveos.org/sabily/> |
+| Distrowatch           | <https://distrowatch.com/table.php?distribution=sabily> |
 | Wikipedia             | <https://en.wikipedia.org/wiki/Sabily> |
 | [on LWN.net](https://lwn.net/Distributions/) |  |
-| Repology              |  |
-| Other links           | <br> |
+| Repology              | - |
+| Other links           | - |
 
 
 ## Build
