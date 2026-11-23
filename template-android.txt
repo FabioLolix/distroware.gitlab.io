@@ -8,7 +8,7 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 ## Website feedback
 
 
-## Overview
+## Overview and history
 
 
 | username | password | notes |
@@ -24,11 +24,15 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 
 
 
+## Other
+
+
+
 ## In the timelines
 
 
 
-## Errata
+## Fabio's notes
 
 
 
@@ -41,15 +45,17 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 | Status                |  |
 | UI                    |  |
 | Launcher              |  |
+| First release         |  |
+| Final release         |  |
 | Source                |  |
 | Download              |  |
 | Country               |  |
 | IRC                   |  |
 | Forum                 |  |
+| Blog / News           |  |
 | Mailing list          |  |
 | Docs                  |  |
 | Bugtracker            |  |
-| Translation           |  |
 | Donations             |  |
 | Commercial            |  |
 | Price                 |  |
@@ -61,10 +67,6 @@ This page is empty or pratically empty; please see how to contribute at <https:/
 | [on LWN.net](https://lwn.net/Distributions/) |  |
 | Repology              |  |
 | Other links           | <br> |
-
-
-## Derivates
-
 
 
 ## Build
@@ -91,4 +93,12 @@ This page source can be found at:
 
 ## Derivates
 
+#### Other derivates
+
+* 
+
+
+#### Derivates
+
+* 
 
