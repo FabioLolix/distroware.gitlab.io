@@ -3,6 +3,12 @@ layout: post
 title: Fullfilling pages
 ---
 
+Contributions are preferred on GitHub
+
+AI generated texts, images and videos are not welcome
+
+***
+
 Download with
 
 `git clone https://github.com/FabioLolix/distroware.gitlab.io`
@@ -11,13 +17,15 @@ or
 
 `git clone https://gitlab.com/Distroware/distroware.gitlab.io`
 
-The default template is `distroware.gitlab.io/template.txt` which need to be copied in the respective subdirectory `distroware/docs/os/(BSD,Linux,LinuxAndroid,OpenSolaris,Plan9)` as $OS-NAME.md, all lowercase
+The default templates are `template-linux.txt, template-bsd.txt, template-osol.txt, template-android.txt` which need to be copied in the respective subdirectory `distroware/docs/os/(BSD,Linux,LinuxAndroid,OpenSolaris,Plan9)` as $OS-NAME.md, all lowercase
+
+***
 
 General note, encapsulate URLs with <> otherwise on the builded site they will not be links
 
 Don't delete user/password table!
 
-For non applicable fileds use `-` or leave empty
+For non applicable fields use `-` or leave empty
 
 For pratically all fields is intended if possible or if applicable
 
@@ -33,10 +41,15 @@ The template isn't definitive and is subject to changes, is possible that some c
 
 * **Screenshot**
 
-  Not mandatory, will deal with them on a second time. Specify version used and credits if needed.
+  Optional, will deal with them on a second time. Specify version used and credits if needed.
 
 
-* **Description and history**
+* **website feedback**
+
+  Optional, a few words on the site usefulness, for example is easy to find where the system is developed from there
+
+
+* **Overview and history**
 
   What the stuff is and a bit of history, wikipedia style more or less.
 
@@ -47,7 +60,9 @@ The template isn't definitive and is subject to changes, is possible that some c
   For remixes/remasters please avoid making verbose descriptions of features inherited from their base
 
 
-* **Developed by**
+***
+
+  A few words on the company developing or the founders
 
   Usually easier to apply for system developed by companies, does not exclude specify 'Founded by'
 
@@ -59,7 +74,7 @@ The template isn't definitive and is subject to changes, is possible that some c
   Default username and password, exist a third field for notes
 
 
-* **License**
+* **License and type**
 
   Usually easier to apply for BSD or OpenSolaris then Linux distributions, writing 'Mix of licenses' is fine, if a project have a preferred license you're welcome to write that.
 
@@ -68,20 +83,22 @@ The template isn't definitive and is subject to changes, is possible that some c
   List regulations of export
 
 
-* **Type**
+  System's type:
 
   Open, Remix, Freeware, Proprietary, Commercial, Source available, One time release, etc
 
 
-* **Packaging**
+* **Development**
 
-  Links to where pacakges can be browsed, investigate if those packages can be build by users, investigate availability of .dsc .orig.tar.xz .debian.tar.xz for .deb, .spec .srcrpm for .rpm, pkgbuild, ebuild, SlackBuild, Makefile, etc
+  Packages:
 
-  Specify if are present out of repository packages and unredestributable software (both pre-installed and available in repository), see [here](https://distroware.gitlab.io/lists/Linux_unredestributable_software/) for a non esaustive list
+  Links to where packages can be browsed, investigate if those packages can be build by users, investigate availability of .dsc .orig.tar.xz .debian.tar.xz for .deb, .spec .srcrpm for .rpm, pkgbuild, ebuild, SlackBuild, Makefile, etc
+
+  Specify if are present out of repository packages and unredestributable software (both pre-installed and available in repository), see [here](https://distroware.gitlab.io/lists/Linux_unredestributable_software/) for a non exhaustive list
 
   Package build files are developed on a version control system? (yes/no)
 
-* **Source**
+  Source:
 
   Links to main repository or GitHub/GitLab organization or equivalent
 
@@ -90,16 +107,28 @@ The template isn't definitive and is subject to changes, is possible that some c
   Link to source archives for GPL2, GPL3, modified LGPL sources, etc compliance
 
 
-* **Repositories**
+  Repositories:
 
   Links browsable repositories
 
   For derivates listing only additional repositories is sufficient
 
 
-* **Building**
+* **Other**
 
-  Investigate if and how is possible to build ISO/IMG or similar
+  Support Secure Boot?
+
+  Age verification?
+
+
+* **In the timeline**
+
+  It is present in the BSD or Linux timelines?
+
+
+* **Fabio's notes**
+
+  Here will be written initial findings and personal notes
 
 
 * **Table**
@@ -122,6 +151,16 @@ The template isn't definitive and is subject to changes, is possible that some c
   Active/Discontinued
 
 
+* **First release**
+
+  First public release with date
+
+
+* **Final release**
+
+  Last release with date
+
+
 * **Architecture**
 
   Currently supported CPU architectures, dropped architectures can be specified in history and in **release** (i.e. v10.1 last x86 image)
@@ -129,7 +168,7 @@ The template isn't definitive and is subject to changes, is possible that some c
 
 * **Category**
 
-  Desktop, Server, Live medium, From RAM, NAS, Media Center, Firewall, Gaming, Retro Gaming, Mobile, Handheld, Telephony,  Clusters, High Performance Computing, Hypervisor  etc
+  Desktop, Server, Live medium, From RAM, NAS, Media Center, Firewall, Gaming, Retro Gaming, Mobile, Handheld, Telephony,  Clusters, High Performance Computing, Hypervisor, etc
 
 
 * **Desktop, default**
@@ -206,17 +245,22 @@ The template isn't definitive and is subject to changes, is possible that some c
 
 * **Language**
 
-  Default languages used or supported, multilang is valid for about 5+ launguages supported
+  Default languages used or supported, multilang is valid for about 5+ languages supported
 
 
 * **Country**
 
-  Usually easier to apply for system developed by companies or by only one individual, writing $COUNRTY, World is valid
+  Usually easier to apply for system developed by companies or by only one individual, writing $COUNTRY, World is valid
 
 
 * **IRC**
 
   Link to IRC (only official)
+
+
+* **Blog / News**
+
+  Links to dedicated blogs or news feed (only official)
 
 
 * **Forum**
@@ -239,14 +283,9 @@ The template isn't definitive and is subject to changes, is possible that some c
   Link to the bugtracker if applicable
 
 
-* **Translation**
-
-  Link to translation portal if applicable
-
-
 * **Donations**
 
-  Link to donations page(s) (links for remixes/freeware will not be active)
+  Link to donations page(s) (links for remixes/freeware will not be added)
 
 
 * **Commercial**
@@ -294,9 +333,11 @@ The template isn't definitive and is subject to changes, is possible that some c
   Link to Repology.org page
 
 
-* **In the timeline**
+* **Other links**
 
-  Yes/No. Is present on BSD or Linux timelines?
+  Links to dedicated pages on `LinuxLinks, Linuxiac, OpenSourceFeed, OS.watch, FOSS Torrents`
+
+  suggestions for other similar sites are welcome (but not AI slop ones)
 
 
 * **Build**
@@ -309,14 +350,23 @@ The template isn't definitive and is subject to changes, is possible that some c
   Ideally: version, release date, link to announcement. Newer on top.
 
 
-***
+* **Selected links**
 
-WIP other possible fields curated by main author:
-
-* `know issues` on distroware or in the timelines
-* `Website feedback` only for less complete website
-* `Errata` wrong info reported by others
-* `Selected articles` curated list of articles
+  Link to insightful articles on the system
 
 
+* **About this page**
 
+  Link to the page `.md` source file on gitlab and github
+
+
+* **Other derivates**
+
+  For system originally derivated from (for example KAOS from Arch Linux), in alphabetical order
+
+
+* **Derivates**
+
+  For derivates, in alphabetical order
+
+  Some systems may have a dedicated part for unofficial ports to other CPU architectures
