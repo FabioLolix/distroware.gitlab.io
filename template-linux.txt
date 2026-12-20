@@ -103,14 +103,12 @@ This page source can be found at:
 * <https://github.com/FabioLolix/distroware.gitlab.io/tree/master/docs/os/Linux/>
 
 
-## Derivates
-
-#### Other derivates
+## Other derivates
 
 * 
 
 
-#### Derivates
+## Derivates
 
 * 
 
