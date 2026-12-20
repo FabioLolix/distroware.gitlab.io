@@ -161,6 +161,13 @@ This page source can be found at:
 * <https://github.com/FabioLolix/distroware.gitlab.io/tree/master/docs/os/Linux/a/arch-linux.md>
 
 
+## Other derivates
+
+* Chakra
+* eweOS
+* KAOS
+
+
 ## Derivates
 
 #### Unofficial ports to other CPU architectures:
@@ -171,15 +178,7 @@ This page source can be found at:
 * [Arch Linux RISC-V](https://github.com/archlinux-riscv)
 * [Loong Arch Linux](https://github.com/loongarchlinux/)
 
-
-#### Other derivates
-
-* Chakra
-* eweOS
-* KAOS
-
-
-#### Derivates
+***
 
 * CachyOS
 * Manjaro
