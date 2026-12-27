@@ -1,17 +1,11 @@
-# $NAME
+# Nura (formerly postmarketOS)
 
 ## Screenshot
 
 
 ## Description and history
 
->
-
-> Developed by
-
-| username | password |  |
-|----------|----------|--|
-|  |  |  |
+https://nura.eco
 
 
 ## License and type
@@ -28,7 +22,7 @@
 
 |                       |  |
 |-----------------------|--|
-| Homepage              |  |
+| Homepage              | <https://nura.eco/> |
 | Homepage backup       |  |
 | Based on              |  |
 | Status                |  |
@@ -44,7 +38,7 @@
 | Installer             |  |
 | Init                  |  |
 | Shell                 |  |
-| C library             |  |
+| C library             | musl |
 | Core utils            |  |
 | Compiler              |  |
 | Language              |  |
@@ -66,7 +60,7 @@
 | Wikipedia             |  |
 | [on LWN.net](https://lwn.net/Distributions/) |  |
 | Repology              |  |
-| In the timeline       |  |
+| In the timeline       | Yes (as postmarketOS) |
 
 
 ## Releases
