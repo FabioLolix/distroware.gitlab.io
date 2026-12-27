@@ -5,7 +5,11 @@ title: Fullfilling pages
 
 Contributions are preferred on GitHub
 
-AI generated texts, images and videos are not welcome
+Submitted AI generated texts and images are not welcome, ok for translations
+
+Please update one page per Pull Request/ Merge Request
+
+Some pages are still on an old templateat the moment (well, likely hundreds)
 
 ***
 
