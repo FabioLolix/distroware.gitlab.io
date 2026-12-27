@@ -71,8 +71,8 @@ Builded the images several times (around 2018 ?)
 | Installer             |  |
 | Init                  | systemD |
 | Shell                 |  |
-| C library             |  |
-| Core utils            | musl |
+| C library             | musl |
+| Core utils            |  |
 | Compiler              |  |
 | Language              |  |
 | Country               |  |
@@ -87,12 +87,12 @@ Builded the images several times (around 2018 ?)
 | Price                 | - |
 | Contact               | - |
 | Social                | <https://social.treehouse.systems/@Nura> <br> <https://bsky.app/profile/postmarketos.org> <br> <https://lemmy.world/c/nura> |
-| ArchiveOS             |  |
+| ArchiveOS             | <https://archiveos.org/postmarketos/> |
 | Distrowatch           | <https://distrowatch.com/table.php?distribution=nura> |
-| Wikipedia             |  |
-| [on LWN.net](https://lwn.net/Distributions/) |  |
-| Repology              |  |
-| Other links           | <br> |
+| Wikipedia             | <https://en.wikipedia.org/wiki/Nura_(operating_system)> |
+| [on LWN.net](https://lwn.net/Distributions/) | Yes, still as postmarketOS |
+| Repology              | - |
+| Other links           | <https://www.linuxlinks.com/postmarketos-alpine-based-linux-distribution/> <br> |
 
 
 ## Build
