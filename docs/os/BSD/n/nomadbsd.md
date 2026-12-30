@@ -49,7 +49,7 @@ BSD 2-Clause is the license of the main repo
 | Status                | dormant |
 | First release         |  |
 | Final release         |  |
-| Architecture          | x86_64 |
+| Architecture          | x86_64, x86 |
 | Category              | Desktop |
 | Desktop (default)     |  |
 | Desktop (available)   |  |
