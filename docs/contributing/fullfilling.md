@@ -3,13 +3,15 @@ layout: post
 title: Fullfilling pages
 ---
 
-Contributions are preferred on GitHub
+#### General guidelines
 
-Submitted AI generated texts and images are not welcome, ok for translations
+* Contributions are preferred on GitHub
 
-Please update one page per Pull Request/ Merge Request
+* Please update one page per Pull Request/ Merge Request
 
-Some pages are still on an old templateat the moment (well, likely hundreds)
+* Submitted AI generated texts and images are not welcome, ok for translations
+
+* Some pages are still on an old template at the moment (well, likely hundreds)
 
 ***
 
@@ -25,18 +27,20 @@ The default templates are `template-linux.txt, template-bsd.txt, template-osol.t
 
 ***
 
-General note, encapsulate URLs with <> otherwise on the builded site they will not be links
+* encapsulate URLs with <> otherwise on the builded site they will not be links
 
-Don't delete user/password table!
+* Don't delete user/password table!
 
-For non applicable fields use `-` or leave empty
+* For non applicable fields use `-` or leave empty
 
-For pratically all fields is intended if possible or if applicable
+* For pratically all fields is intended if possible or if applicable
 
-When updating existing pages please remove leftovers '> ' they are no longer needed.
+* When updating existing pages please remove leftovers '> ' they are no longer needed.
 
 The template isn't definitive and is subject to changes, is possible that some changes will be tested on pages before landing template.txt
 
+
+### Fulfiling pages
 
 * **Name**
 
