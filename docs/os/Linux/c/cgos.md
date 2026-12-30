@@ -51,8 +51,8 @@ Mirror <https://github.com/CanadianGamerOS>
 | Architecture          | x86_64 |
 | Category              | Desktop |
 | Desktop (default)     | KDE Plasma, Hyprland |
-| Desktop (available)   |  |
-| Source                |  |
+| Desktop (available)   | same as parent |
+| Source                | <https://gitlab.com/canadiangamerOS> |
 | Download              |  |
 | Release model         |  |
 | Packaging             |  |
@@ -72,8 +72,8 @@ Mirror <https://github.com/CanadianGamerOS>
 | Docs                  |  |
 | Bugtracker            |  |
 | Donations             |  |
-| Commercial            |  |
-| Price                 |  |
+| Commercial            | - |
+| Price                 | - |
 | Contact               |  |
 | Social                | <br> |
 | ArchiveOS             |  |
@@ -102,8 +102,8 @@ Mirror <https://github.com/CanadianGamerOS>
 
 This page source can be found at:
 
-* <https://gitlab.com/Distroware/distroware.gitlab.io/-/tree/master/docs/os/Linux/>
-* <https://github.com/FabioLolix/distroware.gitlab.io/tree/master/docs/os/Linux/>
+* <https://gitlab.com/Distroware/distroware.gitlab.io/-/tree/master/docs/os/Linux/c/cgos.md>
+* <https://github.com/FabioLolix/distroware.gitlab.io/tree/master/docs/os/Linux/c/cgos.md>
 
 
 ## Other derivates
