@@ -80,7 +80,7 @@ Builded the images several times (around 2018 ?)
 | Forum                 |  |
 | Blog / News           | <https://nura.eco/blog/> <br> <https://nura.eco/blog/feed.atom> |
 | Mailing list          | - |
-| Docs                  | <https://wiki.nura.eco/wiki/Main_Page> <br> <https://nura.eco/faq> |
+| Docs                  | <https://docs.nura.eco/> <br> <https://wiki.nura.eco/wiki/Main_Page> <br> <https://nura.eco/faq> |
 | Bugtracker            |  |
 | Donations             | <https://opencollective.com/nura-project> |
 | Commercial            | - |
